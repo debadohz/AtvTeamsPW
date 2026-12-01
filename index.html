@@ -1,0 +1,79 @@
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="img/favicon.jpg">
+        <link rel="stylesheet" href="style.css">
+        <title>Atividade JSON</title>
+    </head>
+
+    <body>
+        <header>
+            <h1>Explicação sobre funções do JSON</h1>
+        </header>
+        <h2> 1 - JSON Syntax</h2>
+        <p>O JSON (JavaScript Object Notation) é um formato leve de representação e estruturação de dados, conhecido por sua
+            simplicidade e facilidade de leitura. Um documento JSON pode conter diferentes tipos de valores, como objetos
+            (*objects*), arrays, strings, números (*numbers*), valores booleanos (*booleans*) e `null`.
+            Embora possua origem e sintaxe semelhantes às do JavaScript, o JSON apresenta regras próprias e mais restritas.
+            Os objetos são delimitados por chaves (`{}`) e podem conter zero ou mais propriedades, organizadas em pares de
+            chave e valor separados por vírgulas. Além disso, os nomes das propriedades devem obrigatoriamente ser strings
+            delimitadas por aspas duplas, assim como os valores textuais.
+        </p>
+        <h2> 2 - JSON Values</h2>
+        <p>O JSON possui seis tipos de valores: strings, números (*numbers*), objetos (*objects*), arrays, valores booleanos
+            (*booleans*) e `null`. Cada um deles possui características e regras específicas de representação. Os objetos
+            JSON são estruturas delimitadas por chaves (`{}`), que armazenam propriedades organizadas em pares de nome e
+            valor. Os nomes das propriedades devem obrigatoriamente ser strings delimitadas por aspas duplas, enquanto seus
+            valores podem ser qualquer tipo válido no JSON, inclusive outros objetos e arrays. Os arrays, por sua vez, são
+            delimitados por colchetes (`[]`) e representam listas ordenadas de valores. Assim como nos objetos, seus
+            elementos podem conter qualquer tipo de valor JSON válido, permitindo inclusive a criação de estruturas
+            aninhadas. As strings representam sequências de caracteres Unicode delimitadas por aspas duplas. Para
+            representar caracteres especiais, o JSON utiliza sequências de escape iniciadas por uma barra invertida (`\`). O
+            tipo number permite representar números inteiros e de ponto flutuante, sem estabelecer uma distinção entre essas
+            categorias. Entretanto, sua escrita deve respeitar regras específicas, como a utilização de ponto para separar a
+            parte inteira da parte decimal. Valores como `NaN` e `Infinity` não são permitidos. Os valores booleanos são
+            representados exclusivamente por `true` e `false`, enquanto `null` indica a ausência intencional de um valor. É
+            importante ressaltar que `undefined` não faz parte dos tipos de dados reconhecidos pelo JSON. Por possuir uma
+            sintaxe mais restrita que o JavaScript, o JSON não consegue representar diretamente determinados tipos e valores
+            dessa linguagem, como funções (*Function*), símbolos (*Symbol*), números inteiros de precisão arbitrária
+            (*BigInt*), valores indefinidos (*undefined*) e objetos de data (*Date*). No caso das datas, embora não exista
+            um tipo específico para representá-las no JSON, é possível armazená-las como strings. Dessa forma, uma aplicação
+            pode posteriormente interpretar essa string e convertê-la novamente em um objeto de data, conforme sua
+            necessidade.
+        </p>
+        <h2> 3 - JSON Parse</h2>
+        <p>O método `JSON.parse()` é utilizado para interpretar uma string no formato JSON e convertê-la em um valor
+            JavaScript correspondente. Após essa conversão, o resultado pode ser manipulado normalmente pela aplicação,
+            permitindo acessar propriedades de objetos, percorrer arrays e realizar operações com os dados recebidos.**Uso
+            comum do JSON** O JSON é amplamente utilizado na comunicação e na transferência de dados entre aplicações,
+            principalmente por meio de servidores web. Nesse processo, os dados geralmente são enviados e recebidos como
+            textos no formato JSON. Quando uma aplicação recebe essas informações, pode utilizar o método `JSON.parse()`
+            para transformar a string em um valor JavaScript, tornando possível manipular e utilizar os dados dentro do
+            programa.</p>
+        <h2> 4 - JSON Stringify</h2>
+        <p>O método `JSON.stringify()` é utilizado para converter valores JavaScript em uma string no formato JSON,
+            permitindo que os dados sejam representados como texto e utilizados em diferentes aplicações. Essa conversão é
+            especialmente importante em situações que exigem o transporte ou armazenamento de informações, como o envio de
+            dados para servidores por meio do protocolo HTTP, a comunicação entre aplicações e a gravação de informações em
+            arquivos de texto. O método retorna uma string contendo a representação JSON do valor original. Dessa forma,
+            objetos, arrays e outros valores compatíveis podem ser transformados em texto, facilitando sua transmissão e
+            armazenamento. Entretanto, nem todos os valores existentes no JavaScript podem ser representados diretamente
+            pelo JSON. Alguns tipos, como funções, `undefined` e `Symbol`, podem ser ignorados ou apresentar comportamentos
+            específicos durante a conversão. Assim, o JSON oferece uma maneira simples e padronizada de representar dados
+            JavaScript em formato textual, permitindo que sejam posteriormente recuperados por meio do método
+            `JSON.parse()`.</p>
+        <h3>Fontes</h3>
+        <p> 1º https://www.w3schools.com/<br>
+            2º https://developer.mozilla.org/pt-BR/<br>
+            3º https://www.geekhunter.com/pt/blog/o-que-e-json/<br>
+            4º https://contabo.com/blog/json-a-complete-guide-to-syntax-and-data-format-2026/ <br>
+            5º https://restfulapi.net/json-syntax/<br>
+        </p>
+        <footer>BigBig</footer>
+
+    </body>
+
+    </html>
